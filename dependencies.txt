@@ -1,0 +1,2 @@
+pygame==2.6.0
+pygame-menu==3.5.0
