@@ -1,5 +1,5 @@
 ## Overview
-This was an old university project I made (with other 4 members) back when I was still a freshman. This is mostly of historical values.
+This was an old university project I made (with other 4 members) back when I was still a freshman. This is mostly of historical values. Several things have also been changed, since after a while they couldn't be run as is (e.g. the dependencies list). I guess running this project again teaches you something about something called "breaking changes".
 
 ## How to Run
 
